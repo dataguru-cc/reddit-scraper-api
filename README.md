@@ -9,7 +9,7 @@ Scrape Reddit with a JSON API. This repo has working Python examples for DataGur
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [Reddit Comments](#reddit-comments) | Scrape complete nested comment trees and replies from a Reddit post or discussion thread. | $0.001 | [https://dataguru.cc/apis/reddit-comments/](https://dataguru.cc/apis/reddit-comments/) |
-| [Reddit Post](#reddit-post) | Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, flairs, and metadata. | $0.001 | [https://dataguru.cc/apis/reddit-post/](https://dataguru.cc/apis/reddit-post/) |
+| [Reddit Post](#reddit-post) | Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, flairs, and metadata. | $0.0088 | [https://dataguru.cc/apis/reddit-post/](https://dataguru.cc/apis/reddit-post/) |
 
 ## Quick start
 
@@ -102,7 +102,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, flairs, and metadata.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/post`
-- Price: $0.001 per successful request ($1.00 per 1,000)
+- Price: $0.0088 per request ($8.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/reddit-post/
 - Documentation: https://dataguru.cc/documentation/reddit-post/
