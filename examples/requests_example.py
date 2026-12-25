@@ -1,8 +1,8 @@
 """Reddit scraper API: requests example.
 
 Runs DataGuru's Reddit APIs and prints the JSON they return:
-  - Reddit Comments: $0.001 per successful request ($1.00 per 1,000)
-  - Reddit Post: $0.0088 per request ($8.80 per 1,000)
+  - Reddit Comments: $0.0012 per successful request ($1.20 per 1,000)
+  - Reddit Post: $0.0054 per successful request ($5.40 per 1,000)
 
 Setup:
     pip install -r requirements.txt
