@@ -45,7 +45,7 @@ Scrape complete nested comment trees and replies from a Reddit post or discussio
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/comments`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/reddit-comments/
 - Documentation: https://dataguru.cc/documentation/reddit-comments/
 
@@ -103,7 +103,7 @@ Scrape Reddit posts, subreddits, user profiles and listing pages with metrics, f
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/reddit/post`
 - Price: $0.0054 per successful request ($5.40 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/reddit-post/
 - Documentation: https://dataguru.cc/documentation/reddit-post/
 
